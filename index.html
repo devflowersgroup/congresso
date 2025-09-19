@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congresso AO VIVO em Consciência Fonológica - 04 outubro</title>
+    <meta name="description" content="Descubra como 10 mil professoras e mães a melhoraram as atividades de crianças neurodivergentes para acelerar a aprendizagem, leitura e raciocínio lógico em mais de 5x.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Congresso AO VIVO em Consciência Fonológica - 04 outubro">
+    <meta property="og:description" content="Descubra como 10 mil professoras e mães a melhoraram as atividades de crianças neurodivergentes para acelerar a aprendizagem, leitura e raciocínio lógico em mais de 5x.">
+    <meta property="og:image" content="https://www.grupoflowers.com/evidencia do saber/banner-congresso.jpeg">
+
+    <link rel="icon" type="image/png" href="/evidencia do saber/logo.png">
+    <link rel="apple-touch-icon" href="/evidencia do saber/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-blue: #0A192F;
+            --dark-blue-alt: #112240;
+            --gold: #D1A14D;
+            --light-text: #E6F1FF;
+            --cta-bg: #00D084; /* Cor verde do botão, conforme referência */
+            --cta-hover-bg: #00E090; /* Verde mais claro para hover */
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--dark-blue);
+            color: var(--light-text);
+            line-height: 1.7;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .page-header {
+            background-color: rgba(10, 25, 47, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            width: 100%;
+            border-bottom: 1px solid rgba(209, 161, 77, 0.2);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        .header-logo {
+            max-width: 42px;
+        }
+
+        .header-nav .nav-list {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header-nav .nav-list a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s ease;
+            font-size: 10px;
+        }
+
+        .header-nav .nav-list a:hover {
+            color: var(--gold);
+        }
+
+        .nav-button {
+            background-color: var(--cta-bg);
+            color: var(--dark-blue) !important;
+            padding: 10px 20px;
+            border-radius: 6px;
+        }
+        
+        .nav-button:hover {
+            background-color: var(--cta-hover-bg);
+            color: var(--dark-blue) !important;
+        }
+
+        .nav-toggle {
+            display: none;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            padding: 0;
+        }
+        
+        .nav-toggle span {
+             display: block;
+             width: 25px;
+             height: 3px;
+             margin: 5px 0;
+             background-color: var(--light-text);
+             transition: all 0.3s ease-in-out;
+        }
+
+        .header-nav.active .nav-toggle span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .header-nav.active .nav-toggle span:nth-child(2) {
+            opacity: 0;
+        }
+        .header-nav.active .nav-toggle span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+        }
+        
+        h3 {
+             font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        .sub-header {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--light-text);
+            margin-bottom: 30px;
+        }
+        
+        .hero-subheadline {
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--cta-bg);
+            color: var(--dark-blue); /* Texto escuro para contraste com botão verde */
+            font-weight: 700;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            margin: 20px 0;
+            transition: background-color 0.3s ease;
+            text-transform: uppercase;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .cta-button:hover {
+            background-color: var(--cta-hover-bg);
+        }
+
+        /* Highlighted pulsing/glowing CTA */
+        .cta-button.cta-glow {
+            position: relative;
+            background-image: linear-gradient(135deg, var(--cta-bg), var(--cta-hover-bg));
+            box-shadow: 0 0 0 0 rgba(0, 208, 132, 0.45), 0 10px 22px rgba(0, 208, 132, 0.35), 0 0 18px rgba(0, 224, 144, 0.45);
+            animation: pulseGlow 2.2s ease-in-out infinite;
+            will-change: transform, box-shadow;
+        }
+
+        .cta-button.cta-glow:hover {
+            filter: brightness(1.05);
+            box-shadow: 0 0 0 8px rgba(0, 208, 132, 0), 0 14px 28px rgba(0, 208, 132, 0.45), 0 0 28px rgba(0, 224, 144, 0.65);
+        }
+
+        /* Click feedback animation */
+        .cta-button.cta-click-animate {
+            animation: clickPop 450ms cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        @keyframes clickPop {
+            0%   { transform: scale(1); filter: brightness(1); }
+            50%  { transform: scale(1.05); filter: brightness(1.08); }
+            100% { transform: scale(1); filter: brightness(1); }
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 208, 132, 0.45), 0 10px 22px rgba(0, 208, 132, 0.35), 0 0 18px rgba(0, 224, 144, 0.45);
+            }
+            50% {
+                transform: scale(1.02);
+                box-shadow: 0 0 0 10px rgba(0, 208, 132, 0), 0 14px 28px rgba(0, 208, 132, 0.45), 0 0 28px rgba(0, 224, 144, 0.65);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 208, 132, 0.45), 0 10px 22px rgba(0, 208, 132, 0.35), 0 0 18px rgba(0, 224, 144, 0.45);
+            }
+        }
+
+        .section-divider {
+            border: 0;
+            height: 1px;
+            background: rgba(209, 161, 77, 0.2);
+            margin: 50px auto;
+        }
+
+        ul {
+            list-style: none;
+            text-align: left;
+            margin: 30px auto;
+            max-width: 600px;
+        }
+
+        ul li {
+            padding-left: 35px;
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        ul li::before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.2rem;
+        }
+        
+        .nested-list {
+            margin-top: 15px;
+            margin-left: 20px;
+            margin-bottom: 0;
+        }
+        
+        .nested-list li::before {
+            content: '○';
+            font-size: 0.8rem;
+        }
+
+        .price-box {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(209, 161, 77, 0.3);
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        
+        .price-box .official-price {
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+        
+        .price-box .promo-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin: 10px 0;
+        }
+        
+        .price-box .status {
+            font-weight: 700;
+            color: var(--gold); /* Cor ajustada para dourado */
+            opacity: 0.9;
+            margin-top: 15px;
+        }
+
+        .progress-bar-container {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            height: 15px;
+            margin-top: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(209, 161, 77, 0.2);
+        }
+
+        .progress-bar {
+            background-color: var(--gold);
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.5s ease-in-out;
+        }
+
+        .guarantee-box {
+            border: 2px dashed var(--gold);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .instructor-section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            text-align: left;
+        }
+
+        .instructor-section .text {
+            flex: 1;
+        }
+
+        .instructor-section .photo {
+            flex-basis: 300px;
+        }
+
+        .instructor-section img {
+            max-width: 100%;
+            border-radius: 8px; /* Mantendo uma leve borda arredondada para estética */
+        }
+
+        .alt-bg-section {
+            background-color: var(--dark-blue-alt);
+        }
+
+        .faq-section {
+            text-align: left;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(209, 161, 77, 0.2);
+            padding-bottom: 20px;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+
+        .faq-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0;
+            color: var(--gold);
+            cursor: pointer;
+            position: relative;
+            padding-right: 35px;
+        }
+
+        .faq-item h3::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.8rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active h3::after {
+            content: '−';
+        }
+
+        .faq-item blockquote {
+            margin: 0;
+            padding-left: 20px;
+            border-left: 3px solid var(--gold);
+            font-style: italic;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, margin-top 0.4s ease-out;
+            margin-top: 0;
+        }
+        
+        .faq-item.active blockquote {
+            max-height: 500px; /* Adjust as needed for content */
+            margin-top: 15px;
+        }
+
+        .faq-item blockquote p {
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: rgba(230, 241, 255, 0.6);
+            border-top: 1px solid rgba(209, 161, 77, 0.2);
+        }
+        
+        strong {
+             color: var(--gold);
+             font-weight: 700;
+        }
+
+        .benefits-badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .benefit-badge {
+            background-color: var(--dark-blue-alt);
+            color: var(--light-text);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(209, 161, 77, 0.3);
+            display: inline-flex;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            body { font-size: 16px; }
+
+            .instructor-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .header-nav .nav-list {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 65px; /* Adjust based on header height */
+                right: 0;
+                background-color: var(--dark-blue);
+                width: 100%;
+                padding: 20px;
+                text-align: center;
+                gap: 20px;
+                border-top: 1px solid rgba(209, 161, 77, 0.2);
+            }
+
+            .header-nav.active .nav-list {
+                display: flex;
+            }
+
+            .nav-toggle {
+                display: block; /* Show hamburger */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container header-container">
+            <img src="/evidencia do saber/logo.png" alt="Logo Instituto Evidências do Saber" class="header-logo">
+            <nav class="header-nav" id="header-nav">
+                <button class="nav-toggle" id="nav-toggle" aria-label="abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="#solucao">A Solução</a></li>
+                    <li><a href="#conteudo">Conteúdo</a></li>
+                    <li><a href="#cronograma">Cronograma</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                    <li><a href="#oferta" class="nav-button">Ingresso</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section>
+            <div class="container">
+                <p class="sub-header">Congresso em Consciência Fonológica — <strong>AO VIVO • Sábado, 04/10</strong></p>
+                <h1>Um sábado mostrando, na prática, as atividades de alfabetização desenvolvidas pelo <strong>MIT e Harvard.</strong></h1>
+                <p class="hero-subheadline">Descubra como 10 mil professoras e mães a melhoraram as atividades de crianças neurodivergentes para acelerar a aprendizagem, leitura e raciocínio lógico em mais de 5x.</p>
+                
+                <a href="#oferta" class="cta-button">QUERO GARANTIR MINHA VAGA</a>
+
+                <div class="benefits-badges">
+                    <span class="benefit-badge">✓ Domine um passo a passo prático</span>
+                    <span class="benefit-badge">✓ Tenha segurança para ensinar</span>
+                    <span class="benefit-badge">✓ Transforme a alfabetização</span>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção O Problema -->
+        <section class="alt-bg-section">
+            <div class="container">
+                <h2>Você se sente insegura ou perdida ao tentar alfabetizar?</h2>
+                <p>Muitas mães e professoras bem-intencionadas acabam se frustrando com métodos confusos, atividades que não funcionam e a terrível sensação de que a criança está ficando para trás.</p>
+                <p>Ignorar a base da Consciência Fonológica não é apenas um erro técnico; <strong>é arriscar uma vida inteira de dificuldades com a leitura e baixo desempenho escolar para a criança.</strong></p>
+                <p>Se você já se sentiu assim, saiba que a culpa não é sua. Fomos ensinadas de uma forma que simplesmente não funciona para todos. Mas existe um caminho mais seguro e eficaz.</p>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção A Solução -->
+        <section id="solucao">
+            <div class="container">
+                <h2>A maneira mais rápida de transformar a realidade da alfabetização em um único dia.</h2>
+                <p>O Congresso em Consciência Fonológica foi desenhado para ser um atalho. Em vez de meses de estudo e incerteza, você terá um sábado inteiro de conteúdo "mastigado", pronto para aplicar.</p>
+                
+                <ul>
+                    <li><strong>Tudo em um único dia:</strong> Economize seu tempo. Saia do evento no sábado com o plano completo para aplicar já na segunda-feira.</li>
+                    <li><strong>Passo a passo ao vivo:</strong> Aprenda a ensinar os sons das letras corretamente e a usar as mais de 140 atividades para acelerar a leitura.</li>
+                    <li><strong>Aplicação prática real:</strong> Entenda as dinâmicas, exemplos e ajustes finos para crianças neurodivergentes e diferentes níveis de alfabetização.</li>
+                    <li><strong>PDFs liberados:</strong> Todas as apostilas e materiais ficam com você para sempre, para imprimir e aplicar quantas vezes quiser.</li>
+                </ul>
+                <a href="#oferta" class="cta-button">QUERO MINHA VAGA NO CONGRESSO</a>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Quem vai te conduzir -->
+        <section class="alt-bg-section">
+            <div class="container instructor-section">
+                <div class="text">
+                    <h3>Quem vai te conduzir</h3>
+                    <p>Eu sou a <strong>Mariane.</strong> Trabalhei por mais de <strong>15 anos</strong> nos centros de pesquisa federais <strong>INPE e CEMADEN.</strong></p>
+                    <p>Na minha primeira gestação, com o Joaquim, mergulhei na educação e, por mais de <strong>8 anos</strong>, estudei <strong>pedagogia, psicopedagogia, alfabetização, neurociências, educação clássica e filosofia.</strong></p>
+                    <p>Compartilhei minhas técnicas no Instagram e hoje somos uma comunidade com <strong>+100 mil mães e professoras</strong> comprometidas com <strong>ensino de verdade.</strong></p>
+                    <p>Quero te levar comigo nesse <strong>Congresso prático</strong> para você sair <strong>pronta para aplicar.</strong></p>
+                </div>
+                <div class="photo">
+                    <img src="/evidencia do saber/mariane-foto.png" alt="Foto da professora Mariane Assis Dias">
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+        
+        <!-- Seção O que você recebe -->
+        <section id="conteudo">
+            <div class="container">
+                 <h2>Um arsenal completo para a alfabetização</h2>
+                 
+                 <p>Ao garantir sua vaga, você não recebe apenas um curso, mas um pacote completo de transformação:</p>
+                 
+                 <ul>
+                     <li>✅ <strong>Acesso à Congresso Ao Vivo (~5 horas de conteúdo):</strong> Onde vamos, na prática, desvendar a Consciência Fonológica e ensinar a USAR todo o material.</li>
+                     <li>✅ <strong>Apostila de Consciência Fonológica + 2 Livros:</strong> A base do nosso método, com download liberado.</li>
+                         <ul class="nested-list">
+                             <li>Apostila completa (141 págs)</li>
+                             <li>Pré-alfabetização e Consciência Fonológica (com referências de estudo).</li>
+                             <li>Maneiras Criativas de Aplicar Atividades com Alfabeto.</li>
+                         </ul>
+                     </li>
+                     <li>✅ <strong>Masterclasses dentro do Congresso:</strong>
+                         <ul class="nested-list">
+                             <li><strong>Alfabeto:</strong> As 3 informações essenciais para ensinar qualquer criança a ler.</li>
+                             <li><strong>Neurociência da Leitura:</strong> Entenda por que não nascemos programados para ler e como facilitar o processo.</li>
+                         </ul>
+                     </li>
+                     <li>✅ <strong>4 Apostilas de Materiais Adicionais (PDFs):</strong>
+                         <ul class="nested-list">
+                             <li>Atividades para Ensinar os Sons das Letras.</li>
+                             <li>Apostila para Desenvolver a Memória.</li>
+                             <li>Apostila de Prontidão (Coordenação Motora Fina).</li>
+                             <li>Atividades para Consolidar o Princípio Alfabético.</li>
+                         </ul>
+                     </li>
+                     <li>✅ <strong>Garantia de 15 dias e Download de todos os PDFs liberado.</strong></li>
+                 </ul>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Cronograma -->
+        <section class="alt-bg-section" id="cronograma">
+            <div class="container">
+                <h2>Sua jornada prática no Sábado, dia 4/08</h2>
+                <ul>
+                    <li><strong>10:00:</strong> Abertura & Fundamentos da Consciência Fonológica.</li>
+                    <li><strong>10:40:</strong> Sons das letras na prática (técnicas + dinâmicas).</li>
+                    <li><strong>11:20:</strong> Como usar as 140+ atividades (passo a passo).</li>
+                    <li><strong>12:00 – 13:30:</strong> Pausa para almoço.</li>
+                    <li><strong>13:30 – 14:00:</strong> Retorno & Aquecimento (tira-dúvidas rápido).</li>
+                    <li><strong>14:00 – 18:00:</strong> Congresso (alfabeto, prontidão, memória, princípio alfabético) + Q&A final.</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Oferta Especial -->
+        <section id="oferta">
+            <div class="container">
+                <h2>Participe do maior Congresso Online em Consciência Fonológica do Brasil</h2>
+                <p>Todo esse pacote, que inclui o Congresso ao vivo e o acesso a todos os materiais. Garanta sua vaga agora, antes que vire o lote.</p>
+                
+                <div class="price-box">
+                    <p class="official-price">Pós Graduação R$ 3.997,00</p>
+                    <p class="promo-price">LOTE 2: R$ 37</p>
+                    <p class="status">Atenção: 70% das vagas preenchidas.</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 70%;"></div>
+                    </div>
+                </div>
+                
+                <a href="#oferta" id="buy-button" class="cta-button cta-glow">SIM, QUERO GARANTIR MINHA VAGA POR R$37</a>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Garantia -->
+        <section class="alt-bg-section">
+            <div class="container">
+                 <div class="guarantee-box">
+                    <img src="/evidencia do saber/reembolso-selo.png" alt="Selo de Garantia de Reembolso" style="max-width: 180px; margin-bottom: 20px;">
+                    <p>Eu confio tanto no poder deste Congresso que assumo todo o risco por você.</p>
+                    <p>Participe ao vivo, acesse os materiais e, se por qualquer motivo achar que não valeu a pena, basta nos enviar uma mensagem em até 15 dias. Devolvemos 100% do seu dinheiro, sem perguntas.</p>
+                    <p><strong>E você ainda poderá ficar com todos os PDFs de graça.</strong> Simples assim.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção FAQ -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2 style="text-align: center;">Ainda tem dúvidas? Aqui estão as respostas para as perguntas mais comuns.</h2>
+                
+                <div class="faq-item">
+                    <h3>1. Como vai funcionar o evento? É online?</h3>
+                    <blockquote>
+                        <p>Sim, o Congresso é <strong>100% online e ao vivo</strong>. No sábado, dia 04 de Outubro, a partir das 10h da manhã (horário de Brasília), você receberá um link exclusivo para acessar nossa sala de aula virtual. Lá, a professora Mariane conduzirá todo o treinamento, mostrando as atividades na prática, interagindo com os participantes e tirando dúvidas em tempo real. Você só precisa de um celular ou computador com acesso à internet.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>2. O Congresso ficará gravado? Por quanto tempo terei acesso?</h3>
+                    <blockquote>
+                        <p> Sabemos que imprevistos acontecem. Por isso, o Congresso completo será gravado e poderá ser adquirido por R$ 997 com todos os materiais inclusos! Você terá <strong>acesso por 1 ano inteiro</strong> para assistir à gravação e a todos os materiais em PDF quantas vezes quiser, no seu próprio ritmo.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>3. O que acontece exatamente no dia do evento?</h3>
+                    <blockquote>
+                        <p>O dia 04 de Outubro será um sábado de profunda transformação prática. Começaremos às 10h com os fundamentos e, ao longo do dia, mergulharemos em dinâmicas, técnicas para ensinar os sons, como usar as apostilas e estratégias para diferentes perfis de crianças. Teremos uma pausa para o almoço e terminaremos com uma sessão de perguntas e respostas para garantir que ninguém saia com dúvidas. O cronograma completo está detalhado mais acima na página.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>4. E se eu comprar e não gostar? Tenho direito a reembolso?</h3>
+                    <blockquote>
+                    <p>Com certeza. O seu risco é zero. Você tem uma <strong>garantia incondicional de 15 dias</strong>. Isso significa que você pode participar do Congresso ao vivo, acessar os materiais e, se por qualquer motivo não ficar 100% satisfeita, basta nos enviar um único e-mail e nós devolveremos todo o seu investimento, sem burocracia. E você ainda poderá ficar com todos os materiais em PDF.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>5. A compra é segura?</h3>
+                    <blockquote>
+                        <p>Sim, <strong>totalmente segura</strong>. Nosso sistema de pagamento é processado pela Kiwify, uma das maiores e mais seguras plataformas de produtos digitais do Brasil. Seus dados são criptografados e protegidos, seguindo os mais rigorosos padrões de segurança online. Sua compra é 100% confidencial e segura.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>6. O que acontece logo após a minha inscrição?</h3>
+                    <blockquote>
+                        <p>Imediatamente após a confirmação do seu pagamento, você receberá um e-mail automático da Kiwify com o título "Acesso Liberado!" ou similar. Este e-mail conterá seu login e senha para acessar a área de membros, onde você já encontrará alguns dos materiais em PDF para download. Todas as informações sobre o acesso ao evento ao vivo no sábado também serão enviadas por lá e pelo seu e-mail de compra.</p>
+                    </blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>7. Para quem é este Congresso? Serve para o meu caso?</h3>
+                    <blockquote>
+                        <p>Este Congresso foi desenhado para <strong>mães, professoras, pedagogas e qualquer pessoa</strong> que deseje alfabetizar uma criança de forma segura e eficaz. É especialmente poderosa para quem lida com crianças com dificuldades de aprendizagem ou neurodivergentes, mas o método funciona para todos os níveis, desde os primeiros passos na pré-alfabetização até a consolidação da leitura fluente. Se você busca um método prático e baseado em evidências, o Congresso é para você.</p>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Última Chamada -->
+        <section class="alt-bg-section">
+            <div class="container">
+                <h2>Você está a um passo de se tornar a referência que sua criança precisa.</h2>
+                <p>Esta é a sua chance de deixar a insegurança para trás e ganhar um método comprovado para alfabetizar com confiança e sucesso. O segudo lote está com as vagas acabando rapidamente.</p>
+                <a href="#oferta" class="cta-button">QUERO TRANSFORMAR A ALFABETIZAÇÃO AGORA</a>
+            </div>
+        </section>
+
+    <footer>
+        <p>Copyright © Mariane Assis Dias – Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const faqHeaders = document.querySelectorAll('.faq-item h3');
+        faqHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const faqItem = header.parentElement;
+                const currentlyActive = document.querySelector('.faq-item.active');
+
+                if (currentlyActive && currentlyActive !== faqItem) {
+                    currentlyActive.classList.remove('active');
+                }
+                
+                faqItem.classList.toggle('active');
+            });
+        });
+
+        const navToggle = document.getElementById('nav-toggle');
+        const headerNav = document.getElementById('header-nav');
+        const navLinks = document.querySelectorAll('.nav-list a');
+
+        navToggle.addEventListener('click', () => {
+            headerNav.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (headerNav.classList.contains('active')) {
+                    headerNav.classList.remove('active');
+                }
+            });
+        });
+
+        // Smooth scroll fallback for browsers that ignore CSS scroll-behavior
+        const priceSection = document.getElementById('oferta');
+        const priceLinks = document.querySelectorAll('a[href="#oferta"]');
+        priceLinks.forEach(link => {
+            link.addEventListener('click', (event) => {
+                if (!priceSection) { return; }
+                event.preventDefault();
+                priceSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Animate buy button and show popup
+        const buyButtonEl = document.getElementById('buy-button');
+        if (buyButtonEl) {
+            buyButtonEl.addEventListener('click', (event) => {
+                // keep default href if it's an anchor to #oferta but still show feedback & popup
+                event.preventDefault();
+                buyButtonEl.classList.remove('cta-click-animate');
+                // restart animation
+                void buyButtonEl.offsetWidth;
+                buyButtonEl.classList.add('cta-click-animate');
+                alert('vamos fazer 500k');
+            });
+        }
+     </script>
+
+ </body>
+ </html>
+
